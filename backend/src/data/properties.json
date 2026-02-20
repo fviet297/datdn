@@ -1,0 +1,681 @@
+[
+  {
+    "id": 1,
+    "title": "Đất nền biệt thự Ngũ Hành Sơn",
+    "slug": "dat-nen-biet-thu-ngu-hanh-son",
+    "district": "Phường Ngũ Hành Sơn",
+    "address": "Đường Trần Đại Nghĩa, Phường Ngũ Hành Sơn, Đà Nẵng",
+    "location": {
+      "lat": 16.0266137,
+      "lng": 108.2313395
+    },
+    "price": 4200000000,
+    "area": 120,
+    "width": 6,
+    "length": 20,
+    "direction": "Đông Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "sold",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80"
+    ],
+    "features": [
+      "Gần Bãi Mỹ Khê 500m",
+      "Đường nội bộ 12m",
+      "Khu dân cư cao cấp",
+      "Gần Marble Mountains"
+    ],
+    "description": "Lô đất nằm trong khu dân cư cao cấp Ngũ Hành Sơn, cách biển Mỹ Khê chỉ 500m. Khu vực phát triển mạnh với nhiều tiện ích xung quanh.",
+    "pricePerSqm": 35000000
+  },
+  {
+    "id": 2,
+    "title": "Đất view biển Sơn Trà - Bãi Bắc",
+    "slug": "dat-view-bien-son-tra-bai-bac",
+    "district": "Phường Sơn Trà",
+    "address": "Đường Hoàng Sa, Phường Sơn Trà, Đà Nẵng",
+    "location": {
+      "lat": 16.0986,
+      "lng": 108.2485
+    },
+    "price": 8500000000,
+    "area": 200,
+    "width": 10,
+    "length": 20,
+    "direction": "Đông",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&q=80",
+      "https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=800&q=80"
+    ],
+    "features": [
+      "View biển trực diện",
+      "Mặt tiền đường lớn",
+      "Gần cảng Tiên Sa",
+      "Phù hợp nghỉ dưỡng"
+    ],
+    "description": "Lô đất hiếm có view biển trực diện tại bán đảo Sơn Trà. Vị trí đắc địa, tiềm năng đầu tư cao, phù hợp xây khách sạn nghỉ dưỡng.",
+    "pricePerSqm": 42500000
+  },
+  {
+    "id": 3,
+    "title": "Đất khu đô thị FPT City Liên Chiểu",
+    "slug": "dat-khu-do-thi-fpt-city-lien-chieu",
+    "district": "Phường Liên Chiểu",
+    "address": "Đường Nguyễn Sinh Sắc, Phường Liên Chiểu, Đà Nẵng",
+    "location": {
+      "lat": 16.0543,
+      "lng": 108.1456
+    },
+    "price": 2800000000,
+    "area": 100,
+    "width": 5,
+    "length": 20,
+    "direction": "Tây Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80",
+      "https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=800&q=80",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80"
+    ],
+    "features": [
+      "Khu FPT City",
+      "Quy hoạch hiện đại",
+      "Gần Đại học FPT",
+      "Hạ tầng đồng bộ"
+    ],
+    "description": "Lô đất nằm trong Khu đô thị FPT City, quy hoạch bài bản. Tiện ích đầy đủ: trường học, bệnh viện, trung tâm thương mại.",
+    "pricePerSqm": 28000000
+  },
+  {
+    "id": 4,
+    "title": "Đất mặt tiền trung tâm Hải Châu",
+    "slug": "dat-mat-tien-trung-tam-hai-chau",
+    "district": "Phường Hải Châu",
+    "address": "Đường Hùng Vương, Phường Hải Châu, Đà Nẵng",
+    "location": {
+      "lat": 16.0628,
+      "lng": 108.2261
+    },
+    "price": 15000000000,
+    "area": 85,
+    "width": 5,
+    "length": 17,
+    "direction": "Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80",
+      "https://images.unsplash.com/photo-1598228723793-52759bba239c?w=800&q=80"
+    ],
+    "features": [
+      "Mặt tiền đường lớn",
+      "Trung tâm thành phố",
+      "Kinh doanh đắc địa",
+      "Tiện ích tất cả xung quanh"
+    ],
+    "description": "Lô đất mặt tiền đường Hùng Vương, vị trí trung tâm thành phố Đà Nẵng. Phù hợp kinh doanh, văn phòng hoặc nhà phố thương mại.",
+    "pricePerSqm": 176470000
+  },
+  {
+    "id": 5,
+    "title": "Đất giá rẻ Cẩm Lệ - Hòa Khánh",
+    "slug": "dat-gia-re-cam-le-hoa-khanh",
+    "district": "Phường Cẩm Lệ",
+    "address": "Đường Nguyễn Hữu Thọ, Phường Cẩm Lệ, Đà Nẵng",
+    "location": {
+      "lat": 16.0201,
+      "lng": 108.2012
+    },
+    "price": 1900000000,
+    "area": 150,
+    "width": 7.5,
+    "length": 20,
+    "direction": "Bắc",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800&q=80",
+      "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=800&q=80",
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&q=80"
+    ],
+    "features": [
+      "Diện tích rộng",
+      "Giá tốt nhất khu vực",
+      "Gần KCN Hòa Khánh",
+      "Dân cư ổn định"
+    ],
+    "description": "Lô đất diện tích lớn giá tốt tại Cẩm Lệ. Khu vực dân cư đông đúc, gần Khu Công nghiệp Hòa Khánh, phù hợp xây nhà ở hoặc cho thuê.",
+    "pricePerSqm": 12666667
+  },
+  {
+    "id": 6,
+    "title": "Đất khu dân cư Hòa Xuân Cẩm Lệ",
+    "slug": "dat-khu-dan-cu-hoa-xuan-cam-le",
+    "district": "Phường Hòa Xuân",
+    "address": "Đường 7.5m, khu dân cư Hòa Xuân, Phường Hòa Xuân, Đà Nẵng",
+    "location": {
+      "lat": 16.0012,
+      "lng": 108.2134
+    },
+    "price": 3500000000,
+    "area": 180,
+    "width": 9,
+    "length": 20,
+    "direction": "Đông Bắc",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?w=800&q=80",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80"
+    ],
+    "features": [
+      "Khu dân cư mới",
+      "Hạ tầng hoàn chỉnh",
+      "Gần sông Cẩm Lệ",
+      "An ninh tốt"
+    ],
+    "description": "Lô đất trong khu dân cư Hòa Xuân mới quy hoạch, hạ tầng hoàn chỉnh. Khu vực phát triển nhanh, cách trung tâm thành phố 8km.",
+    "pricePerSqm": 19444444
+  },
+  {
+    "id": 7,
+    "title": "Đất ven biển Mỹ Khê - Sơn Trà",
+    "slug": "dat-ven-bien-my-khe-son-tra",
+    "district": "Phường An Hải",
+    "address": "Đường Võ Nguyên Giáp, Phường An Hải, Đà Nẵng",
+    "location": {
+      "lat": 16.0678,
+      "lng": 108.2478
+    },
+    "price": 12000000000,
+    "area": 90,
+    "width": 5,
+    "length": 18,
+    "direction": "Đông",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800&q=80",
+      "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=800&q=80",
+      "https://images.unsplash.com/photo-1502005097973-6a7082348e28?w=800&q=80"
+    ],
+    "features": [
+      "Cách biển 50m",
+      "Đường Võ Nguyên Giáp",
+      "Resort & khách sạn xung quanh",
+      "Tiềm năng cao"
+    ],
+    "description": "Vị trí vàng ven biển Mỹ Khê, một trong những bãi biển đẹp nhất thế giới. Phù hợp xây homestay, khách sạn mini hoặc biệt thự nghỉ dưỡng.",
+    "pricePerSqm": 133333333
+  },
+  {
+    "id": 8,
+    "title": "Đất biệt thự sinh thái Hòa Quý",
+    "slug": "dat-biet-thu-sinh-thai-hoa-quy",
+    "district": "Phường Ngũ Hành Sơn",
+    "address": "Đường Cổ Mân, Phường Ngũ Hành Sơn, Đà Nẵng",
+    "location": {
+      "lat": 16.0089,
+      "lng": 108.2567
+    },
+    "price": 5100000000,
+    "area": 160,
+    "width": 8,
+    "length": 20,
+    "direction": "Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800&q=80",
+      "https://images.unsplash.com/photo-1591474200742-8e512e6f98f8?w=800&q=80",
+      "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?w=800&q=80"
+    ],
+    "features": [
+      "Gần KĐT FPT",
+      "Mặt tiền đường quy hoạch",
+      "Sinh thái trong lành",
+      "Gần sông Cổ Cò"
+    ],
+    "description": "Lô đất biệt thự trong khu sinh thái tại Hòa Quý. Không khí trong lành, cảnh quan xanh mát, gần dự án FPT Complex và sông Cổ Cò.",
+    "pricePerSqm": 31875000
+  },
+  {
+    "id": 9,
+    "title": "Đất thương mại trung tâm Hải Châu",
+    "slug": "dat-thuong-mai-trung-tam-hai-chau",
+    "district": "Phường Hải Châu",
+    "address": "Đường Lê Duẩn, Phường Hải Châu, Đà Nẵng",
+    "location": {
+      "lat": 16.0471,
+      "lng": 108.2068
+    },
+    "price": 22000000000,
+    "area": 75,
+    "width": 5,
+    "length": 15,
+    "direction": "Đông Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&q=80",
+      "https://images.unsplash.com/photo-1555636222-cae831e670b3?w=800&q=80"
+    ],
+    "features": [
+      "Mặt tiền đường Lê Duẩn",
+      "Gần ga Đà Nẵng",
+      "Thương mại đắc địa",
+      "Đầu tư sinh lời cao"
+    ],
+    "description": "Lô đất thương mại mặt tiền đường Lê Duẩn, ngay trung tâm thành phố Đà Nẵng. Cơ hội đầu tư hiếm có, phù hợp văn phòng, showroom.",
+    "pricePerSqm": 293333333
+  },
+  {
+    "id": 10,
+    "title": "Đất ngoại ô Hòa Phước - Giá rẻ",
+    "slug": "dat-ngoai-o-hoa-phuoc-gia-re",
+    "district": "Xã Hòa Vang",
+    "address": "Thôn Phước Thái, Xã Hòa Vang, Đà Nẵng",
+    "location": {
+      "lat": 15.9856,
+      "lng": 108.2234
+    },
+    "price": 950000000,
+    "area": 300,
+    "width": 15,
+    "length": 20,
+    "direction": "Đông",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80",
+      "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800&q=80",
+      "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80"
+    ],
+    "features": [
+      "Diện tích lớn 300m²",
+      "Giá cực tốt",
+      "Không khí trong lành",
+      "Tiềm năng tăng giá"
+    ],
+    "description": "Lô đất rộng rãi vùng ngoại ô Hòa Phước, giá đầu tư cực tốt. Phù hợp làm trang trại, nhà vườn hoặc tích lũy đất dài hạn.",
+    "pricePerSqm": 3166667
+  },
+  {
+    "id": 11,
+    "title": "Đất nền khu quy hoạch Ngũ Hành Sơn",
+    "slug": "dat-nen-khu-quy-hoach-ngu-hanh-son",
+    "district": "Phường Ngũ Hành Sơn",
+    "address": "Đường Lê Văn Lương, Phường Ngũ Hành Sơn, Đà Nẵng",
+    "location": {
+      "lat": 16.0388432,
+      "lng": 108.2096243
+    },
+    "price": 3800000000,
+    "area": 120,
+    "width": 6,
+    "length": 20,
+    "direction": "Đông Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80"
+    ],
+    "features": [
+      "Khu quy hoạch mới",
+      "Gần Non Nước",
+      "Đường 10.5m",
+      "Sổ đỏ chính chủ"
+    ],
+    "description": "Lô đất trong khu quy hoạch mới tại Ngũ Hành Sơn, gần danh thắng Non Nước. Đường nội bộ 10.5m, hạ tầng đồng bộ, pháp lý sạch.",
+    "pricePerSqm": 31666667
+  },
+  {
+    "id": 12,
+    "title": "Đất mặt tiền Thanh Khê - Gần sân bay",
+    "slug": "dat-mat-tien-thanh-khe-gan-san-bay",
+    "district": "Phường Thanh Khê",
+    "address": "Đường Điện Biên Phủ, Phường Thanh Khê, Đà Nẵng",
+    "location": {
+      "lat": 16.0712,
+      "lng": 108.1978
+    },
+    "price": 6800000000,
+    "area": 95,
+    "width": 5,
+    "length": 19,
+    "direction": "Tây",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+    ],
+    "features": [
+      "Cách sân bay 800m",
+      "Mặt tiền đường lớn 20m",
+      "Khu thương mại sầm uất",
+      "Gần trường học, bệnh viện"
+    ],
+    "description": "Lô đất mặt tiền đắc địa trên đường Điện Biên Phủ, cách sân bay quốc tế Đà Nẵng chỉ 800m. Phù hợp kinh doanh, văn phòng, nhà hàng hoặc cho thuê dịch vụ.",
+    "pricePerSqm": 71578947
+  },
+  {
+    "id": 13,
+    "title": "Đất khu công nghiệp Hòa Khánh mở rộng",
+    "slug": "dat-khu-cong-nghiep-hoa-khanh-mo-rong",
+    "district": "Phường Hòa Khánh",
+    "address": "Đường Trần Thị Lý, Phường Hòa Khánh, Đà Nẵng",
+    "location": {
+      "lat": 16.0845,
+      "lng": 108.1512
+    },
+    "price": 2100000000,
+    "area": 200,
+    "width": 10,
+    "length": 20,
+    "direction": "Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80",
+      "https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=800&q=80",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80"
+    ],
+    "features": [
+      "Gần KCN Hòa Khánh mở rộng",
+      "Đường nội bộ 10m",
+      "Phù hợp nhà xưởng/kho",
+      "Điện 3 pha sẵn có"
+    ],
+    "description": "Lô đất diện tích lớn gần Khu công nghiệp Hòa Khánh mở rộng. Lý tưởng cho nhà xưởng, kho bãi hoặc văn phòng phục vụ doanh nghiệp sản xuất.",
+    "pricePerSqm": 10500000
+  },
+  {
+    "id": 14,
+    "title": "Đất phân lô Hòa Cường - Trung tâm mới",
+    "slug": "dat-phan-lo-hoa-cuong-trung-tam-moi",
+    "district": "Phường Hòa Cường",
+    "address": "Đường Ngô Quyền, Phường Hòa Cường, Đà Nẵng",
+    "location": {
+      "lat": 16.0389,
+      "lng": 108.2145
+    },
+    "price": 4500000000,
+    "area": 120,
+    "width": 6,
+    "length": 20,
+    "direction": "Đông Bắc",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80",
+      "https://images.unsplash.com/photo-1582063289852-62e3ba2747f8?w=800&q=80"
+    ],
+    "features": [
+      "Nằm trong lô phân đất quy hoạch",
+      "Gần trung tâm hành chính mới",
+      "Hạ tầng hoàn chỉnh",
+      "Khu dân cư văn minh"
+    ],
+    "description": "Lô đất phân lô đường Ngô Quyền, khu vực phát triển mạnh phía Nam thành phố. Hạ tầng giao thông thuận tiện, gần các khu hành chính và thương mại mới.",
+    "pricePerSqm": 37500000
+  },
+  {
+    "id": 15,
+    "title": "Đất hẻm ô tô An Khê - Giá đầu tư",
+    "slug": "dat-hem-o-to-an-khe-gia-dau-tu",
+    "district": "Phường An Khê",
+    "address": "Hẻm đường Ông Ích Khiêm, Phường An Khê, Đà Nẵng",
+    "location": {
+      "lat": 16.0559,
+      "lng": 108.2102
+    },
+    "price": 1650000000,
+    "area": 75,
+    "width": 5,
+    "length": 15,
+    "direction": "Bắc",
+    "legalStatus": "Sổ hồng",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&q=80",
+      "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=800&q=80",
+      "https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800&q=80"
+    ],
+    "features": [
+      "Hẻm thông ô tô",
+      "Gần chợ An Khê",
+      "Dân cư hiện hữu đông đúc",
+      "Phù hợp xây nhà ở"
+    ],
+    "description": "Lô đất hẻm thông ô tô tại An Khê, khu dân cư đông đúc, gần chợ và tiện ích thiết yếu. Giá phù hợp cho người mua để ở hoặc đầu tư cho thuê.",
+    "pricePerSqm": 22000000
+  },
+  {
+    "id": 16,
+    "title": "Đất nghỉ dưỡng Hải Vân - View núi biển",
+    "slug": "dat-nghi-duong-hai-van-view-nui-bien",
+    "district": "Phường Hải Vân",
+    "address": "Đường ven biển, Phường Hải Vân, Đà Nẵng",
+    "location": {
+      "lat": 16.1812,
+      "lng": 108.0989
+    },
+    "price": 3200000000,
+    "area": 500,
+    "width": 20,
+    "length": 25,
+    "direction": "Đông Nam",
+    "legalStatus": "Đang hoàn thiện",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80",
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80",
+      "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800&q=80"
+    ],
+    "features": [
+      "View đèo Hải Vân hùng vĩ",
+      "Không khí trong lành",
+      "Tiềm năng du lịch sinh thái",
+      "Diện tích lớn 500m²"
+    ],
+    "description": "Lô đất rộng 500m² tại chân đèo Hải Vân, view núi và biển tuyệt đẹp. Thích hợp xây biệt thự nghỉ dưỡng, homestay sinh thái hoặc tích lũy đầu tư dài hạn.",
+    "pricePerSqm": 6400000
+  },
+  {
+    "id": 17,
+    "title": "Đất thổ cư An Hải - Sát biển Mỹ Khê",
+    "slug": "dat-tho-cu-an-hai-sat-bien-my-khe",
+    "district": "Phường An Hải",
+    "address": "Đường Lê Văn Hiến, Phường An Hải, Đà Nẵng",
+    "location": {
+      "lat": 16.0751,
+      "lng": 108.2401
+    },
+    "price": 7200000000,
+    "area": 110,
+    "width": 5.5,
+    "length": 20,
+    "direction": "Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
+      "https://images.unsplash.com/photo-1592595896551-12b371d546d5?w=800&q=80",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&q=80"
+    ],
+    "features": [
+      "Cách biển Mỹ Khê 300m",
+      "Khu du lịch phát triển mạnh",
+      "Đường ô tô thông thoáng",
+      "Cho thuê homestay tiềm năng cao"
+    ],
+    "description": "Đất thổ cư sổ đỏ ngay tại An Hải, bán đảo Sơn Trà. Cách bờ biển Mỹ Khê chỉ 300m, khu vực du lịch sôi động. Lý tưởng xây homestay, villa hoặc nhà phố cho thuê.",
+    "pricePerSqm": 65454545
+  },
+  {
+    "id": 18,
+    "title": "Đất vườn Xã Hòa Tiến - Trang trại sinh thái",
+    "slug": "dat-vuon-xa-hoa-tien-trang-trai-sinh-thai",
+    "district": "Xã Hòa Tiến",
+    "address": "Thôn Giáng Nam, Xã Hòa Tiến, Đà Nẵng",
+    "location": {
+      "lat": 15.9701,
+      "lng": 108.1876
+    },
+    "price": 750000000,
+    "area": 1000,
+    "width": 25,
+    "length": 40,
+    "direction": "Đông",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80",
+      "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80",
+      "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800&q=80"
+    ],
+    "features": [
+      "Diện tích lớn 1000m²",
+      "Đất vườn màu mỡ",
+      "Giá rẻ nhất khu vực",
+      "Phù hợp trang trại, nhà vườn"
+    ],
+    "description": "Lô đất vườn rộng 1000m² tại Hòa Tiến, ngoại ô Đà Nẵng. Không khí trong lành, cách trung tâm thành phố 15km. Phù hợp làm trang trại hữu cơ, khu du lịch sinh thái hoặc đầu tư tích lũy.",
+    "pricePerSqm": 750000
+  },
+  {
+    "id": 19,
+    "title": "Đất nền góc 2 mặt tiền Hòa Xuân",
+    "slug": "dat-nen-goc-2-mat-tien-hoa-xuan",
+    "district": "Phường Hòa Xuân",
+    "address": "Góc đường Cao Xuân Huy & Đỗ Bá, Phường Hòa Xuân, Đà Nẵng",
+    "location": {
+      "lat": 16.0034,
+      "lng": 108.2089
+    },
+    "price": 5800000000,
+    "area": 145,
+    "width": 8,
+    "length": 18,
+    "direction": "Đông Nam",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80",
+      "https://images.unsplash.com/photo-1505843513577-22bb7d21e455?w=800&q=80",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80"
+    ],
+    "features": [
+      "Lô góc 2 mặt tiền",
+      "Khu đô thị Hòa Xuân quy hoạch đẹp",
+      "Gần công viên & hồ sinh thái",
+      "Dễ xây nhà phố kinh doanh"
+    ],
+    "description": "Lô đất góc 2 mặt tiền hiếm có tại khu đô thị Hòa Xuân. Vị trí đẹp nhìn ra công viên và hồ sinh thái. Khu vực quy hoạch bài bản, hạ tầng hoàn chỉnh.",
+    "pricePerSqm": 40000000
+  },
+  {
+    "id": 20,
+    "title": "Đất mặt tiền Trần Phú - View biển trực diện",
+    "slug": "dat-mat-tien-tran-phu-view-bien-truc-dien",
+    "district": "Phường Hải Châu",
+    "address": "Đường Trần Phú, Phường Hải Châu, Đà Nẵng",
+    "location": {
+      "lat": 16.0672,
+      "lng": 108.2234
+    },
+    "price": 18500000000,
+    "area": 60,
+    "width": 4,
+    "length": 15,
+    "direction": "Bắc",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "available",
+    "images": [
+      "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80",
+      "https://images.unsplash.com/photo-1598228723793-52759bba239c?w=800&q=80",
+      "https://images.unsplash.com/photo-1555636222-cae831e670b3?w=800&q=80"
+    ],
+    "features": [
+      "Vị trí trung tâm số 1 Đà Nẵng",
+      "View biển Đà Nẵng trực diện",
+      "40m đến bờ biển",
+      "Pháp lý sạch, sổ đỏ riêng"
+    ],
+    "description": "Lô đất siêu hiếm mặt tiền đường Trần Phú, trung tâm Đà Nẵng, cách bờ biển chỉ 40m. Cơ hội đầu tư đặc biệt trong bối cảnh quỹ đất trung tâm ngày càng khan hiếm.",
+    "pricePerSqm": 308333333
+  },
+  {
+    "id": 21,
+    "title": "Đất biệt thự Sơn Trà - Khu resort cao cấp",
+    "slug": "dat-biet-thu-son-tra-khu-resort-cao-cap",
+    "district": "Phường Sơn Trà",
+    "address": "Đường Bạch Đằng Đông, Phường Sơn Trà, Đà Nẵng",
+    "location": {
+      "lat": 16.1132,
+      "lng": 108.2312
+    },
+    "price": 25000000000,
+    "area": 320,
+    "width": 16,
+    "length": 20,
+    "direction": "Đông",
+    "legalStatus": "Sổ đỏ chính chủ",
+    "status": "hot",
+    "images": [
+      "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
+      "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=800&q=80"
+    ],
+    "features": [
+      "View biển 180 độ",
+      "Khu biệt thự resort cao cấp",
+      "Nằm trong bán đảo Sơn Trà",
+      "Tiếp giáp khu Intercontinental"
+    ],
+    "description": "Lô đất biệt thự hàng hiếm trong khu resort cao cấp tại Sơn Trà. View biển 180 độ tuyệt mãn, bên cạnh các resort 5 sao. Cơ hội sở hữu bất động sản nghỉ dưỡng đẳng cấp nhất Đà Nẵng.",
+    "pricePerSqm": 78125000
+  },
+  {
+    "id": 22,
+    "title": "Soluta quas quod molestiae.",
+    "slug": "soluta-quas-quod-molestiae",
+    "district": "Xã Duy Nghĩa",
+    "address": "Et illum sequi sapiente dolorem architecto exercitationem perspiciatis hic ipsam.",
+    "location": {
+      "lat": 15.9784722,
+      "lng": 108.2600927
+    },
+    "price": 430,
+    "area": 297,
+    "width": 597,
+    "length": 72,
+    "direction": "Tây",
+    "legalStatus": "Đang hoàn thiện",
+    "status": "sold",
+    "images": [
+      "/uploads/img_1771568365230_xjvw2t.avif",
+      "/uploads/img_1771568367332_fpbtfn.avif",
+      "/uploads/img_1771568369869_y9dxrl.avif",
+      "/uploads/img_1771568377951_u4fcsm.avif"
+    ],
+    "features": [
+      "Earum est consequuntur perferendis ad repellendus dicta facilis."
+    ],
+    "description": "Distinctio accusamus magnam doloremque sapiente.",
+    "pricePerSqm": 1
+  }
+]
